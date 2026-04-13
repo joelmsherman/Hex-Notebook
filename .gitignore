@@ -1,0 +1,38 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data — never commit raw extracts or credentials
+data/
+*.csv
+*.parquet
+*.xlsx
+*.db
+*.sqlite
+
+# Hex CLI local state (credentials live in system keyring; config is user-global)
+.hex/
+
+# Claude Code local state
+.claude/projects/
+.claude/todos/
+.claude/shell-snapshots/
+.claude/statsig/
